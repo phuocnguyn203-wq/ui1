@@ -16,9 +16,9 @@ colors:
   paper-white: "#ffffff"
   reader-ground: "#f4f4f4"
   reader-ink: "#2b2b2b"
-  night-ground: "#141414"
-  night-page: "#1c1c1c"
-  night-ink: "#d4d4d4"
+  night-ground: "#141518"
+  night-surface: "#1c1d22"
+  night-ink: "#d4d4d8"
   night-indigo: "#aab4f0"
 typography:
   display:
@@ -146,7 +146,8 @@ Rejected: the generic card-grid comic site with hover overlays and gradient bann
 - Home: Đọc tiếp cards, then a two-column story list beside a sticky Đọc nhiều nhất ranking.
 - Chapters are text links with relative times; a small indigo dot marks a new chapter.
 - Photo covers (free-licence Unsplash photos with the title set over them) supply all saturated colour.
-- Reader: paper page, indigo progress line, light and dark modes.
+- Reader: paper page, indigo progress line.
+- Site-wide light and dark themes (dark added 2026-12-17 at user request).
 
 ## Colors
 
@@ -169,7 +170,10 @@ Indigo for actions and the logo, a neutral grey working palette, and orange for 
 - **Pill Grey / Pill Ink** (`pill-grey`, `pill-ink`): cover placeholder ground and chip text; genre chips use a cooler #f1f2f6 ground.
 - **Paper White** (`paper-white`): page ground, reader page.
 - **Reader Ground / Reader Ink** (`reader-ground`, `reader-ink`): the grey desk behind the reader page and its text colour.
-- **Night set** (`night-ground`, `night-page`, `night-ink`, `night-indigo`): reader dark mode only; `night-indigo` replaces indigo for links, hovers, and focus on dark.
+- **Night set** (`night-ground`, `night-surface`, `night-ink`, `night-indigo`): the dark theme. Every colour is a CSS custom property on `:root`; `[data-theme="dark"]` on `<html>` swaps the values (bg #141518, surfaces #1c1d22, soft panels #1a1b20, fields #25262d, lines #2c2d34). In dark, `--brand` becomes night-indigo #aab4f0 so links and current states stay readable, and brand fills (primary button, badges) carry dark ink `--on-brand` #141938. The logo mark stays #3d4fb3 in both themes; the hero and covers are always dark and pin their own white ink.
+
+### Theme switching
+A sun/moon icon button in the header (all widths) flips the theme; the reader's Sáng/Tối buttons set the same theme. The choice is saved in `localStorage['ba:theme']`; with no saved choice the site follows `prefers-color-scheme`. An inline script in each page's `<head>` sets `data-theme` before first paint, so there is no light flash.
 
 ### Named Rules
 **The Indigo Accent Rule.** Indigo marks the logo, actions, current state and progress; it never floods content areas or the header. Saturated colour in content comes only from cover and banner photos.
@@ -269,7 +273,7 @@ Bordered list (hairline, 6px radius) of chapter links with right-aligned tabular
 - **Bar:** sticky, 97% white, hairline bottom, 38px outlined controls that fill indigo on hover, a chapter select, and a 3px indigo progress line along the bottom edge.
 - **Settings popover:** 248px, 8px radius, size and theme toggles; pressed toggles show indigo mist with indigo border.
 - **Page:** see Typography (Reading) and Layout.
-- **Dark mode:** night ground and page, night ink text, #262626 controls, night-indigo accents, no page shadow.
+- **Dark mode:** follows the site theme: night ground, night surface page, night ink, night-indigo accents, no page shadow.
 
 ### Featured Banner
 A contained card (14px radius, 320px tall) inside the page container, not full-bleed. Each slide is the story's cover photo (1400x560 crop) under a dark indigo-black scrim that fades left to right (flat 74% on phones), with white text: title, two-line description, translucent tag chips, two buttons, and the cover on the right, upright and unshadowed. The story palette colour shows while the photo loads. Controls: pause and dot indicators bottom-left, circular arrows at the edges (hidden on mobile). Shown on the unfiltered home only.

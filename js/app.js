@@ -125,6 +125,7 @@
       <input id="search-input" name="q" type="search" value="${esc(q)}" placeholder="Tìm tên truyện, tác giả…" autocomplete="off" enterkeyhint="search" required>
     </form>
     <div class="header-actions">
+      <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Giao diện tối">${icon('moon').replace('class="icon"', 'class="icon i-moon"')}${icon('sun').replace('class="icon"', 'class="icon i-sun"')}</button>
       <button class="btn btn-quiet auth-btn" type="button" data-auth="login">Đăng nhập</button>
       <button class="btn btn-primary auth-btn" type="button" data-auth="register">Đăng ký</button>
       <button class="icon-btn search-toggle" type="button" id="search-toggle" aria-label="Tìm kiếm" aria-expanded="${q ? 'true' : 'false'}" aria-controls="search-bar">${icon('search')}</button>
@@ -180,7 +181,21 @@ ${authDialog()}`;
     toastTimer = setTimeout(() => t.classList.remove('is-visible'), 2800);
   }
 
+  /* ---------- theme: <html data-theme>, saved in ba:theme, first set by the inline script in <head> ---------- */
+  const isDark = () => document.documentElement.dataset.theme === 'dark';
+  function syncTheme() {
+    $$('[data-theme-toggle]').forEach(b => b.setAttribute('aria-pressed', String(isDark())));
+    $$('[data-dark]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.dark === String(isDark()))));
+  }
+  function setTheme(dark) {
+    document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+    store.set('ba:theme', dark ? 'dark' : 'light');
+    syncTheme();
+  }
+
   function bindChrome() {
+    syncTheme();
+    $('[data-theme-toggle]').addEventListener('click', () => setTheme(!isDark()));
     document.addEventListener('click', e => {
       const soon = e.target.closest(`[${SOON}]`);
       if (soon) {
@@ -635,7 +650,7 @@ ${authDialog()}`;
     const history = store.get('ba:history', {});
     const { [c.id]: _old, ...rest } = history; // newest read goes last, for "Đọc tiếp"
     store.set('ba:history', { ...rest, [c.id]: n });
-    const prefs = { size: 18, dark: false, ...store.get('ba:reader', {}) };
+    const prefs = { size: 18, ...store.get('ba:reader', {}) };
     if (!SIZES.includes(prefs.size)) prefs.size = 18;
 
     const prev = n > 1 ? readUrl(c, n - 1) : null;
@@ -692,12 +707,11 @@ ${authDialog()}`;
 
     const prose = $('#prose');
     const applyPrefs = () => {
-      document.body.classList.toggle('is-dark', prefs.dark);
       prose.style.setProperty('--read-size', `${prefs.size}px`);
       $('#rs-size').textContent = `${prefs.size}px`;
       $('[data-size="-1"]').disabled = prefs.size === SIZES[0];
       $('[data-size="1"]').disabled = prefs.size === SIZES.at(-1);
-      $$('[data-dark]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.dark === String(prefs.dark))));
+      syncTheme();
       store.set('ba:reader', prefs);
     };
     applyPrefs();
@@ -705,8 +719,8 @@ ${authDialog()}`;
       const size = e.target.closest('[data-size]');
       const theme = e.target.closest('[data-dark]');
       if (size) prefs.size = SIZES[Math.min(Math.max(SIZES.indexOf(prefs.size) + Number(size.dataset.size), 0), SIZES.length - 1)];
-      if (theme) prefs.dark = theme.dataset.dark === 'true';
-      if (size || theme) applyPrefs();
+      if (theme) setTheme(theme.dataset.dark === 'true');
+      if (size) applyPrefs();
     });
 
     $$('[data-chapter-select]').forEach(s => s.addEventListener('change', () => { location.href = readUrl(c, s.value); }));
