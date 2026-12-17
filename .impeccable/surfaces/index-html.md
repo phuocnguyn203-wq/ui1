@@ -21,7 +21,7 @@ OWN-WORLD: One white header bar with an indigo (#3D4FB3) logo mark and accents, 
 
 STORY: Visitor sees the featured banner, scans titles updated today, clicks a chapter pill and is reading; or opens a title, sees rating, genres, status, and the full chapter list with "continue reading".
 
-FIRST VIEWPORT: White header (logo mark and name, four sentence-case nav items, search field, Đăng nhập and Đăng ký), a contained 320px featured banner, then Đọc tiếp cards when the reader has history, then "Chương mới cập nhật" beside the "Đọc nhiều nhất" ranking.
+FIRST VIEWPORT: White header (logo mark and name, four sentence-case nav items, search field, Đăng nhập and Đăng ký), a contained 320px featured banner, then Đọc tiếp cards when the reader has history, then "Mới cập nhật" beside the "Đọc nhiều nhất" ranking.
 
 FORM: Started from the user-pinned reference, then reworked at the user's request so it does not read as a copy (2026-12-17); the user kept this over four rolled alternatives. Signature move: each story row carries its two newest chapters as direct links with relative times, the primary route into reading.
 

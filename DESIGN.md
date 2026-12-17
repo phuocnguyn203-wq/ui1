@@ -244,7 +244,7 @@ Solid, compact, confident.
 - **Mới tag:** indigo mist, indigo-deep 11px 800, beside new chapters in the chapter table.
 
 ### Story Row (signature)
-72px cover left, then title (700 15.5px, optional indigo 18+ badge), "author · ★ 4.6" meta line, and the two newest chapters as text links with right-aligned relative times (Hôm nay, Hôm qua, N ngày trước, then dd/mm/yyyy). A new chapter gets a 7px indigo dot and a bold indigo time. Rows sit two per line on desktop, divided by hairlines; 12 show at first, "Xem thêm truyện" reveals 12 more and moves focus to the first new row.
+72px cover left, then title (700 15.5px, optional indigo 18+ badge), "author · ★ 4.6" meta line, a 3-line synopsis (13.5px, clamped with an ellipsis), and one small line with the newest chapter as a link, "·", and its relative time (Hôm nay, Hôm qua, N ngày trước); when new (2 days), the time is indigo bold with an indigo dot after it. The section is titled "Mới cập nhật". Synopsis replaced the two-chapter list at user request (2026-12-17) so new readers can pick by story, not chapter count.
 
 ### Book Cover
 A 5:7 box (container query units, so it scales from 52px to 220px): Unsplash photo cropped with `fit=crop&crop=entropy`, a top and bottom scrim (flat: no spine or page-edge effect, by user request), then the imprint (`BRAND.mark`) at the top and the uppercase 900 title plus tracked author at the bottom, all in white. The story's palette colour is the ground while the photo loads or if it fails (the img removes itself on error). Every story in `js/data.js` carries a `photo` id; swap in a real cover image by replacing `cover()` in `js/app.js`.
@@ -282,7 +282,7 @@ A contained card (14px radius, 320px tall) inside the page container, not full-b
 
 ### Do:
 - **Do** use indigo for chrome and interaction states, and keep content areas neutral.
-- **Do** route every listing row into reading through its two newest chapters as text links with relative times.
+- **Do** let listing rows sell the story with its synopsis, and keep one link to the newest chapter with its relative time.
 - **Do** separate list items with hairline rules (1px #e7e7e7), not cards.
 - **Do** keep Mulish as the only family and build hierarchy from weight.
 - **Do** keep covers flat: no shadow, spine or tilt.

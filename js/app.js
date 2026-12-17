@@ -340,13 +340,14 @@ ${authDialog()}`;
 
   /* ---------- list page ---------- */
   function updateItem(c) {
-    const chs = chapters(c).slice(-2).reverse();
+    const ch = chapters(c).at(-1);
     return `<li class="story-row">
   <a class="cover-link" href="${detailUrl(c)}" tabindex="-1" aria-hidden="true">${cover(c)}</a>
   <div class="story-body">
     <h3 class="story-title">${c.adult ? '<span class="badge-adult" title="Dành cho độc giả từ 18 tuổi">18+</span>' : ''}<a href="${detailUrl(c)}">${esc(c.title)}</a></h3>
     <p class="story-meta">${esc(c.author)} · <span class="score"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${STAR}"/></svg><span class="sr-only">Đánh giá </span>${c.rating}</span></p>
-    <ul class="latest">${chs.map(ch => `<li${isNew(ch.date) ? ' class="is-new"' : ''}><a href="${readUrl(c, ch.n)}" title="${esc(ch.label)}">${esc(ch.label.split(':')[0])}</a><time datetime="${ch.date.toISOString().slice(0, 10)}">${relDay(ch.date)}</time>${isNew(ch.date) ? '<span class="sr-only">, chương mới</span>' : ''}</li>`).join('')}</ul>
+    <p class="story-synopsis">${esc(c.desc)}</p>
+    <p class="latest${isNew(ch.date) ? ' is-new' : ''}"><a href="${readUrl(c, ch.n)}" title="${esc(ch.label)}">${esc(ch.label.split(':')[0])}</a><span aria-hidden="true">·</span><time datetime="${ch.date.toISOString().slice(0, 10)}">${relDay(ch.date)}</time>${isNew(ch.date) ? '<span class="sr-only">, chương mới</span>' : ''}</p>
   </div>
 </li>`;
   }
@@ -468,7 +469,7 @@ ${authDialog()}`;
       heading = 'Tủ truyện của bạn';
     } else {
       if (done) items = items.filter(c => c.status === 'Hoàn thành');
-      heading = done ? 'Truyện đã hoàn thành' : 'Chương mới cập nhật';
+      heading = done ? 'Truyện đã hoàn thành' : 'Mới cập nhật';
     }
     items.sort((a, b) => a.daysAgo - b.daysAgo || b.views - a.views);
     const home = !q && !genre && !shelf && !done;
