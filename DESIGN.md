@@ -172,6 +172,8 @@ Indigo for actions and the logo, a neutral grey working palette, and orange for 
 - **Reader Ground / Reader Ink** (`reader-ground`, `reader-ink`): the grey desk behind the reader page and its text colour.
 - **Night set** (`night-ground`, `night-surface`, `night-ink`, `night-indigo`): the dark theme. Every colour is a CSS custom property on `:root`; `[data-theme="dark"]` on `<html>` swaps the values (bg #141518, surfaces #1c1d22, soft panels #1a1b20, fields #25262d, lines #2c2d34). In dark, `--brand` becomes night-indigo #aab4f0 so links and current states stay readable, and brand fills (primary button, badges) carry dark ink `--on-brand` #141938. The logo mark stays #3d4fb3 in both themes; the hero and covers are always dark and pin their own white ink.
 
+Browser surfaces follow the theme: selection, caret (`caret-color: var(--brand)`), scrollbar (`--border`), native controls via `color-scheme`. Rank numbers 4+ use `--dim` (#7d8196 light, 3.5:1 on the ranking panel).
+
 ### Theme switching
 A sun/moon icon button in the header (all widths) flips the theme; the reader's Sáng/Tối buttons set the same theme. The choice is saved in `localStorage['ba:theme']`; with no saved choice the site follows `prefers-color-scheme`. An inline script in each page's `<head>` sets `data-theme` before first paint, so there is no light flash.
 
@@ -219,7 +221,7 @@ Flat everywhere, covers included (user request, 2026-12-17): covers have no shad
 ### Shadow Vocabulary
 - **Reader page** (`box-shadow: 0 10px 30px -20px rgb(0 0 0 / .35)`): light mode only; removed in dark mode.
 - **Popover** (`box-shadow: 0 18px 40px -18px rgb(0 0 0 / .4)`): reader settings panel.
-- **Dialog** (`box-shadow: 0 24px 60px -20px rgb(0 0 0 / .45)`): auth dialog; toast uses `0 10px 30px -10px rgb(0 0 0 / .5)`.
+- **Dialog** (`box-shadow: 0 24px 60px -20px rgb(0 0 0 / .45)`): auth dialog; toast uses `0 10px 30px -10px rgb(0 0 0 / .5)`. The toast is inverted in both themes (title-colour ground, page-colour text) so it always stands off the page.
 
 ### Named Rules
 **The Flat Covers Rule.** Covers are flat images: no shadow, spine, page edge or tilt. Only the reader page and floating layers cast shadows; rows, chips, buttons and covers stay flat. Shadows are soft negative-spread drops, never hard offsets.
