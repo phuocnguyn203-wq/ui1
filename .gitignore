@@ -1,0 +1,5 @@
+.claude/
+.impeccable/mocks/
+.impeccable/questions/
+.impeccable/review/
+.playwright-mcp/

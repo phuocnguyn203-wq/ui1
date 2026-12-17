@@ -1,0 +1,484 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-17T00:00:00Z",
+  "title": "Design System: BookApp",
+  "extensions": {
+    "colorMeta": {
+      "brand-indigo": {
+        "role": "primary",
+        "displayName": "Ink Indigo",
+        "tonalRamp": [
+          "oklch(15% 0.12 275)",
+          "oklch(25% 0.12 275)",
+          "oklch(35% 0.12 275)",
+          "oklch(48% 0.12 275)",
+          "oklch(60% 0.12 275)",
+          "oklch(72% 0.12 275)",
+          "oklch(84% 0.12 275)",
+          "oklch(95% 0.12 275)"
+        ]
+      },
+      "indigo-deep": {
+        "role": "primary",
+        "displayName": "Indigo Deep",
+        "tonalRamp": [
+          "oklch(15% 0.12 275)",
+          "oklch(25% 0.12 275)",
+          "oklch(35% 0.12 275)",
+          "oklch(48% 0.12 275)",
+          "oklch(60% 0.12 275)",
+          "oklch(72% 0.12 275)",
+          "oklch(84% 0.12 275)",
+          "oklch(95% 0.12 275)"
+        ]
+      },
+      "indigo-mist": {
+        "role": "primary",
+        "displayName": "Indigo Mist",
+        "tonalRamp": [
+          "oklch(15% 0.12 275)",
+          "oklch(25% 0.12 275)",
+          "oklch(35% 0.12 275)",
+          "oklch(48% 0.12 275)",
+          "oklch(60% 0.12 275)",
+          "oklch(72% 0.12 275)",
+          "oklch(84% 0.12 275)",
+          "oklch(95% 0.12 275)"
+        ]
+      },
+      "star-orange": {
+        "role": "tertiary",
+        "displayName": "Star Orange",
+        "tonalRamp": [
+          "oklch(15% 0.17 55)",
+          "oklch(25% 0.17 55)",
+          "oklch(35% 0.17 55)",
+          "oklch(48% 0.17 55)",
+          "oklch(60% 0.17 55)",
+          "oklch(72% 0.17 55)",
+          "oklch(84% 0.17 55)",
+          "oklch(95% 0.17 55)"
+        ]
+      },
+      "new-red": {
+        "role": "tertiary",
+        "displayName": "New Red",
+        "tonalRamp": [
+          "oklch(15% 0.17 25)",
+          "oklch(25% 0.17 25)",
+          "oklch(35% 0.17 25)",
+          "oklch(48% 0.17 25)",
+          "oklch(60% 0.17 25)",
+          "oklch(72% 0.17 25)",
+          "oklch(84% 0.17 25)",
+          "oklch(95% 0.17 25)"
+        ]
+      },
+      "charcoal-title": {
+        "role": "neutral",
+        "displayName": "Charcoal Title",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(25% 0 0)",
+          "oklch(35% 0 0)",
+          "oklch(48% 0 0)",
+          "oklch(60% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "graphite-text": {
+        "role": "neutral",
+        "displayName": "Graphite Text",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(25% 0 0)",
+          "oklch(35% 0 0)",
+          "oklch(48% 0 0)",
+          "oklch(60% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "ash-muted": {
+        "role": "neutral",
+        "displayName": "Ash Muted",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(25% 0 0)",
+          "oklch(35% 0 0)",
+          "oklch(48% 0 0)",
+          "oklch(60% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(25% 0 0)",
+          "oklch(35% 0 0)",
+          "oklch(48% 0 0)",
+          "oklch(60% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "pill-grey": {
+        "role": "neutral",
+        "displayName": "Pill Grey",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(25% 0 0)",
+          "oklch(35% 0 0)",
+          "oklch(48% 0 0)",
+          "oklch(60% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "pill-ink": {
+        "role": "neutral",
+        "displayName": "Pill Ink",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(25% 0 0)",
+          "oklch(35% 0 0)",
+          "oklch(48% 0 0)",
+          "oklch(60% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "paper-white": {
+        "role": "neutral",
+        "displayName": "Paper White",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(25% 0 0)",
+          "oklch(35% 0 0)",
+          "oklch(48% 0 0)",
+          "oklch(60% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "reader-ground": {
+        "role": "neutral",
+        "displayName": "Reader Ground",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(25% 0 0)",
+          "oklch(35% 0 0)",
+          "oklch(48% 0 0)",
+          "oklch(60% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "reader-ink": {
+        "role": "neutral",
+        "displayName": "Reader Ink",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(25% 0 0)",
+          "oklch(35% 0 0)",
+          "oklch(48% 0 0)",
+          "oklch(60% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "night-ground": {
+        "role": "neutral",
+        "displayName": "Night Ground",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(25% 0 0)",
+          "oklch(35% 0 0)",
+          "oklch(48% 0 0)",
+          "oklch(60% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "night-page": {
+        "role": "neutral",
+        "displayName": "Night Page",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(25% 0 0)",
+          "oklch(35% 0 0)",
+          "oklch(48% 0 0)",
+          "oklch(60% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "night-ink": {
+        "role": "neutral",
+        "displayName": "Night Ink",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(25% 0 0)",
+          "oklch(35% 0 0)",
+          "oklch(48% 0 0)",
+          "oklch(60% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "night-indigo": {
+        "role": "primary",
+        "displayName": "Night Indigo",
+        "tonalRamp": [
+          "oklch(15% 0.12 275)",
+          "oklch(25% 0.12 275)",
+          "oklch(35% 0.12 275)",
+          "oklch(48% 0.12 275)",
+          "oklch(60% 0.12 275)",
+          "oklch(72% 0.12 275)",
+          "oklch(84% 0.12 275)",
+          "oklch(95% 0.12 275)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Wordmark only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Featured banner titles."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Story name on detail; reader chapter heading."
+      },
+      "section": {
+        "displayName": "Section",
+        "purpose": "Uppercase listing section heads."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Default UI and list text."
+      },
+      "reading": {
+        "displayName": "Reading",
+        "purpose": "Chapter prose, user-adjustable 16-22px."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Uppercase nav and settings labels."
+      },
+      "chip": {
+        "displayName": "Chip",
+        "purpose": "Chapter and genre chips."
+      }
+    },
+    "shadows": [
+      {
+        "name": "cover-sm",
+        "value": "0 6px 14px -8px rgb(0 0 0 / .5)",
+        "purpose": "List covers."
+      },
+      {
+        "name": "cover-lg",
+        "value": "0 16px 32px -16px rgb(0 0 0 / .5)",
+        "purpose": "Detail cover."
+      },
+      {
+        "name": "hero-cover",
+        "value": "0 22px 40px -16px rgb(0 0 0 / .6)",
+        "purpose": "Tilted banner cover."
+      },
+      {
+        "name": "reader-page",
+        "value": "0 10px 30px -20px rgb(0 0 0 / .35)",
+        "purpose": "Reader page, light mode only."
+      },
+      {
+        "name": "popover",
+        "value": "0 18px 40px -18px rgb(0 0 0 / .4)",
+        "purpose": "Reader settings panel."
+      },
+      {
+        "name": "dialog",
+        "value": "0 24px 60px -20px rgb(0 0 0 / .45)",
+        "purpose": "Auth dialog."
+      },
+      {
+        "name": "toast",
+        "value": "0 10px 30px -10px rgb(0 0 0 / .5)",
+        "purpose": "Toast."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Slides, drawer, dialog, cover zoom, reader bar hide, toast."
+      },
+      {
+        "name": "state-fast",
+        "value": ".2s",
+        "purpose": "Colour and border state transitions."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "0.01ms",
+        "purpose": "All animation and transition collapsed under prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "lg",
+        "value": "1100px"
+      },
+      {
+        "name": "md",
+        "value": "900px"
+      },
+      {
+        "name": "sm",
+        "value": "640px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Main call to action: read, continue.",
+      "html": "<button class=\"ds-btn ds-btn-primary\">Đọc từ đầu</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:42px;padding:0 20px;border-radius:6px;border:1px solid transparent;font:700 14px Mulish,system-ui,sans-serif;cursor:pointer;transition:background-color .2s,border-color .2s,color .2s} .ds-btn-primary{background:#3d4fb3;color:#fff} .ds-btn-primary:hover{background:#2f3d8f} .ds-btn:focus-visible{outline:2px solid #3d4fb3;outline-offset:2px}"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Secondary action; also a toggle (follow) via aria-pressed.",
+      "html": "<button class=\"ds-btn-outline\" aria-pressed=\"false\">Theo dõi</button>",
+      "css": ".ds-btn-outline{height:42px;padding:0 20px;border-radius:6px;border:1px solid #3d4fb3;background:#fff;color:#3d4fb3;font:700 14px Mulish,system-ui,sans-serif;cursor:pointer;transition:background-color .2s,color .2s} .ds-btn-outline:hover,.ds-btn-outline[aria-pressed=true]{background:#eceefa;color:#2f3d8f} .ds-btn-outline:focus-visible{outline:2px solid #3d4fb3;outline-offset:2px}"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Form and chapter-search input.",
+      "html": "<input class=\"ds-input\" placeholder=\"Tìm chương...\">",
+      "css": ".ds-input{width:260px;height:42px;padding:0 12px;border:1px solid #cfcfcf;border-radius:6px;background:#fff;color:#2e2e2e;font:15px Mulish,system-ui,sans-serif} .ds-input:focus{border-color:#3d4fb3} .ds-input:focus-visible{outline:2px solid #3d4fb3;outline-offset:2px}"
+    },
+    {
+      "name": "Reader Page",
+      "kind": "card",
+      "refersTo": "reader-page",
+      "description": "Chapter prose on a paper page over light grey.",
+      "html": "<article class=\"ds-prose\"><h1>Chương 1: Hẻm nhỏ</h1><p>Bảo quay về con hẻm nhỏ nơi có chiếc rổ gãy vành treo trên cột điện.</p></article>",
+      "css": ".ds-prose{max-width:68ch;padding:48px 48px 56px;background:#fff;color:#2b2b2b;border-radius:6px;box-shadow:0 10px 30px -20px rgb(0 0 0 / .35);font:18px/1.85 Mulish,system-ui,sans-serif} .ds-prose h1{margin:0 0 16px;font-size:1.45em;font-weight:800;line-height:1.3;color:#2e2e2e} .ds-prose p{margin:0 0 .55em;text-indent:1.5em}"
+    },
+    {
+      "name": "Header",
+      "kind": "navigation",
+      "refersTo": "header",
+      "description": "One white bar: logo mark, sentence-case nav, search field, login and register.",
+      "html": "<header class=\"ds-hd\"><b class=\"ds-hd-logo\"><i></i>BookApp</b><nav><a aria-current=\"page\">Truyện mới</a><a>Hoàn thành</a><a>Tủ truyện</a></nav><input placeholder=\"Tìm tên truyện, tác giả…\"><button class=\"ds-hd-q\">Đăng nhập</button><button class=\"ds-hd-p\">Đăng ký</button></header>",
+      "css": ".ds-hd{display:flex;align-items:center;gap:20px;height:68px;padding:0 24px;background:#fff;border-bottom:1px solid #e7e7e7;font-family:Mulish,system-ui,sans-serif} .ds-hd-logo{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:900;color:#2e2e2e} .ds-hd-logo i{width:32px;height:32px;border-radius:7px;background:#3d4fb3} .ds-hd nav{display:flex;gap:2px} .ds-hd nav a{padding:8px 12px;border-radius:8px;font-weight:700;font-size:14.5px;color:#4d4d4d} .ds-hd nav a[aria-current]{background:#eceefa;color:#2f3d8f} .ds-hd input{flex:1;height:40px;padding:0 14px;border:0;border-radius:8px;background:#f1f2f6;font:15px Mulish,system-ui,sans-serif} .ds-hd button{height:40px;padding:0 16px;border:0;border-radius:6px;font:700 14px Mulish,system-ui,sans-serif} .ds-hd-q{background:none;color:#2e2e2e} .ds-hd-p{background:#3d4fb3;color:#fff}"
+    },
+    {
+      "name": "Story Row",
+      "kind": "list-item",
+      "refersTo": null,
+      "description": "Cover, title, author and score, then the two newest chapters as links with relative times; an indigo dot marks a new chapter.",
+      "html": "<div class=\"ds-row\"><i class=\"ds-row-cv\"></i><div><b>Vua Bóng Rổ Hẻm 42</b><p>Trần Minh Khang · <span>★ 4.6</span></p><ul><li class=\"new\"><a>Chương 128</a><time>Hôm nay</time></li><li><a>Chương 127</a><time>10/12/2026</time></li></ul></div></div>",
+      "css": ".ds-row{display:flex;gap:16px;width:380px;padding:18px 0;border-bottom:1px solid #e7e7e7;font-family:Mulish,system-ui,sans-serif} .ds-row-cv{width:72px;height:101px;flex:none;border-radius:3px;background:#f2c230} .ds-row>div{flex:1} .ds-row b{font-size:15.5px;color:#2e2e2e} .ds-row p{margin:3px 0 10px;font-size:13px;color:#6b6b6b} .ds-row p span{font-weight:700;color:#b85c00} .ds-row ul{list-style:none;margin:0;padding:0;display:grid;gap:6px} .ds-row li{display:flex;font-size:13.5px} .ds-row a{font-weight:700;color:#2e2e2e} .ds-row time{margin-left:auto;font-size:12.5px;color:#6b6b6b} .ds-row .new a::after{content:'';display:inline-block;width:7px;height:7px;margin-left:7px;border-radius:50%;background:#3d4fb3;vertical-align:2px} .ds-row .new time{color:#2f3d8f;font-weight:700}"
+    },
+    {
+      "name": "Đọc tiếp Card",
+      "kind": "card",
+      "refersTo": null,
+      "description": "Unfinished story with chapter position and a progress bar.",
+      "html": "<div class=\"ds-res\"><i></i><div><b>Bến Đò Không Người</b><p>Chương 3 / 38</p><span><s style=\"width:8%\"></s></span></div></div>",
+      "css": ".ds-res{display:flex;gap:12px;width:270px;padding:12px;border:1px solid #e7e7e7;border-radius:10px;font-family:Mulish,system-ui,sans-serif} .ds-res i{width:52px;height:73px;flex:none;border-radius:3px;background:#264653} .ds-res>div{flex:1} .ds-res b{font-size:15.5px;color:#2e2e2e} .ds-res p{margin:3px 0 8px;font-size:13px;color:#6b6b6b} .ds-res span{display:block;height:4px;border-radius:2px;background:#e9eaf1;overflow:hidden} .ds-res s{display:block;height:100%;background:#3d4fb3}"
+    },
+    {
+      "name": "Load More",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Full-width outline button that replaces page numbers.",
+      "html": "<button class=\"ds-more\">Xem thêm truyện</button>",
+      "css": ".ds-more{width:380px;height:42px;border:1px solid #3d4fb3;border-radius:6px;background:#fff;color:#3d4fb3;font:700 14px Mulish,system-ui,sans-serif;cursor:pointer} .ds-more:hover{background:#eceefa;color:#2f3d8f}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Neighborhood Story Stall",
+    "overview": "A dense, friendly reading portal: one white header bar, a contained featured banner, your unfinished stories under \"Đọc tiếp\", then new chapters beside a most-read ranking. The page is built to be scanned, not admired; every row is a door straight into the newest chapter. It began from comi.mobi's listing page and was deliberately reworked away from it (header, rows, paging, footer, colour) so it reads as its own product.\n\nDensity is the point on listing and detail; the reader is the opposite, a single white page on light grey with a 68ch measure, user-set size (16 to 22px) and a dark mode. Colour lives in two places only: the indigo chrome and the generated per-story cover and banner art. Everything between is charcoal, grey, and hairlines.\n\nRejected: the generic card-grid comic site with hover overlays and gradient banners.",
+    "keyCharacteristics": [
+      "One white header: logo mark, sentence-case nav, always-visible search, login and register.",
+      "Mulish everywhere, from the 900-weight wordmark to the reading text.",
+      "Home: Đọc tiếp cards, then a two-column story list beside a sticky Đọc nhiều nhất ranking.",
+      "Chapters are text links with relative times; a small indigo dot marks a new chapter.",
+      "Generated cover/banner art supplies all saturated colour.",
+      "Reader: paper page, indigo progress line, light and dark modes."
+    ],
+    "rules": [
+      {
+        "name": "The Indigo Accent Rule",
+        "body": "Indigo marks the logo, actions, current state and progress; it never floods content areas or the header. Saturated colour in content comes only from cover and banner art.",
+        "section": "colors"
+      },
+      {
+        "name": "The Signals Stay Small Rule",
+        "body": "Orange is for ratings, red is for errors. Neither becomes a button, background, or decoration.",
+        "section": "colors"
+      },
+      {
+        "name": "The Weight Not Family Rule",
+        "body": "Hierarchy comes from Mulish weight and size; no second typeface.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Dates Rule",
+        "body": "Dates, chapter numbers, counts, and ranking numbers use tabular numerals.",
+        "section": "typography"
+      },
+      {
+        "name": "The Books Have Weight Rule",
+        "body": "Only covers, the reader page, and floating layers cast shadows; rows, chips, and buttons stay flat. Shadows are soft negative-spread drops, never hard offsets.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** use indigo for chrome and interaction states, and keep content areas neutral.",
+      "**Do** route every listing row into reading through its two newest chapters as text links with relative times.",
+      "**Do** separate list items with hairline rules (1px #e7e7e7), not cards.",
+      "**Do** keep Mulish as the only family and build hierarchy from weight.",
+      "**Do** give covers soft drop shadows and keep everything else flat.",
+      "**Do** keep the reader at a 68ch measure with 1.85 line-height and support both light and dark modes.",
+      "**Do** keep the brand name in the single BRAND constant; it is a placeholder."
+    ],
+    "donts": [
+      "**Don't** copy the reference site's name, logo, or artwork, or bring back its signature pieces: a coloured top bar over a white sub-nav, uppercase menus, grey chapter pills with a red NEW tag, square page-number boxes, or a centred footer.",
+      "**Don't** bring back the reference's green (#41855E); the indigo keeps the site from reading as a copy.",
+      "**Don't** build card grids with hover overlays or gradient banners.",
+      "**Don't** use orange for anything but ratings, or red for anything but errors.",
+      "**Don't** put shadows on rows, chips, or buttons."
+    ]
+  }
+}
